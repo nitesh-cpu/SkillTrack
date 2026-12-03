@@ -39,7 +39,7 @@ import RecommendationsPage from './pages/student/RecommendationsPage';
 import SkillDetailPage from './pages/student/SkillDetailPage';
 import SkillsPage from './pages/student/SkillsPage';
 import { ROLE_HOME } from './utils/constants';
-function Authenticated({ roles }) {
+export function Authenticated({ roles }) {
     const { user, isLoading } = useAuth();
     const location = useLocation();
     if (isLoading)
